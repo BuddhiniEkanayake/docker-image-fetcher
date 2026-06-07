@@ -1,0 +1,7 @@
+.env
+output.csv
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
